@@ -1,0 +1,8 @@
+.heading {
+    color: #ffffff !important;
+    -webkit-background-clip: unset !important;
+    background-clip: unset !important;
+}
+tbody tr:nth-child(odd) {
+    background-color: #024156;
+}
